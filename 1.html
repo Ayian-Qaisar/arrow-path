@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Triangle Loop</title>
+  </head>
+  <body
+    style="
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    "
+  >
+    <svg
+      style="width: 90%; height: 90%"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="-40 -40 828.14 814.96"
+    >
+      <defs>
+        <path
+          id="orbitPath"
+          d="M725.01,357.93c0,320.54-31.48,352.03-352.03,352.03S20.95,678.47,20.95,357.93,52.44,5.9,372.98,5.9s352.03,31.49,352.03,352.03Z"
+        />
+      </defs>
+
+      <!-- Dashed orbit ring -->
+      <use
+        href="#orbitPath"
+        style="
+          fill: none;
+          stroke: #ff75d1;
+          stroke-dasharray: 11.96 11.96;
+          stroke-miterlimit: 10;
+          stroke-width: 3px;
+        "
+      />
+
+      <!-- Inner shapes -->
+      <path
+        d="M574.07,367.48c0,182.12-17.9,200-200,200s-200-17.88-200-200,17.88-200,200-200,200,17.9,200,200Z"
+        style="fill: #fff1fa"
+      />
+      <path
+        d="M474.07,367.48c0,91.06-8.95,100-100,100s-100-8.94-100-100,8.94-100,100-100,100,8.95,100,100Z"
+        style="fill: #ffbae8"
+      />
+      <path
+        d="M374.07,300.44c-61.05,0-67.04,6-67.04,67.04s6,67.04,67.04,67.04,67.04-6,67.04-67.04-6-67.04-67.04-67.04ZM415.72,326.44l-19.33,19.33c-.48.48-.76,1.14-.76,1.83v19.42c0,.69-.27,1.35-.76,1.83l-20.8,20.8v19.48c0,.77-.93,1.15-1.47.61l-18.62-18.62c-.54-.54-.16-1.47.61-1.47h19.48v-19.84c0-.95-.77-1.72-1.72-1.72h-18.76c-.69,0-1.34-.27-1.83-.76l-19.33-19.33c-.54-.54-.16-1.47.61-1.47h39.32c.95,0,1.72-.77,1.72-1.73v-18.11c0-.95.77-1.72,1.73-1.72h39.31c.77,0,1.15.93.61,1.47Z"
+        style="fill: #1a1d21"
+      />
+
+      <!--
+    Arrow shape: matches the original — a chunky arrowhead.
+    Defined pointing UP (tip at top), centred at 0,0.
+    rotate="auto" will rotate it to follow the path tangent,
+    but SVG animateMotion treats the element's +X axis as "forward".
+    So we pre-rotate the points so the tip is in the +X direction.
+    tip-right: tip at (14,0), base corners at (-10,-12) and (-10,12)
+  -->
+
+      <!-- Arrow 1: 0% -->
+      <polygon
+        points="22,0 -10,-28 -10,28"
+        fill="#1a1d21"
+        stroke="#1a1d21"
+        stroke-width="4"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      >
+        <animateMotion
+          dur="8s"
+          begin="0s"
+          repeatCount="indefinite"
+          rotate="auto"
+          calcMode="linear"
+        >
+          <mpath href="#orbitPath" />
+        </animateMotion>
+      </polygon>
+
+      <!-- Arrow 2: 20% offset = -6.4s -->
+      <polygon
+        points="22,0 -10,-28 -10,28"
+        fill="#1a1d21"
+        stroke="#1a1d21"
+        stroke-width="4"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      >
+        <animateMotion
+          dur="8s"
+          begin="-6.4s"
+          repeatCount="indefinite"
+          rotate="auto"
+          calcMode="linear"
+        >
+          <mpath href="#orbitPath" />
+        </animateMotion>
+      </polygon>
+
+      <!-- Arrow 3: 40% offset = -4.8s -->
+      <polygon
+        points="22,0 -10,-28 -10,28"
+        fill="#1a1d21"
+        stroke="#1a1d21"
+        stroke-width="4"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      >
+        <animateMotion
+          dur="8s"
+          begin="-4.8s"
+          repeatCount="indefinite"
+          rotate="auto"
+          calcMode="linear"
+        >
+          <mpath href="#orbitPath" />
+        </animateMotion>
+      </polygon>
+
+      <!-- Arrow 4: 60% offset = -3.2s -->
+      <polygon
+        points="22,0 -10,-28 -10,28"
+        fill="#1a1d21"
+        stroke="#1a1d21"
+        stroke-width="4"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      >
+        <animateMotion
+          dur="8s"
+          begin="-3.2s"
+          repeatCount="indefinite"
+          rotate="auto"
+          calcMode="linear"
+        >
+          <mpath href="#orbitPath" />
+        </animateMotion>
+      </polygon>
+
+      <!-- Arrow 5: 80% offset = -1.6s -->
+      <polygon
+        points="22,0 -10,-28 -10,28"
+        fill="#1a1d21"
+        stroke="#1a1d21"
+        stroke-width="4"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+      >
+        <animateMotion
+          dur="8s"
+          begin="-1.6s"
+          repeatCount="indefinite"
+          rotate="auto"
+          calcMode="linear"
+        >
+          <mpath href="#orbitPath" />
+        </animateMotion>
+      </polygon>
+    </svg>
+  </body>
+</html>
